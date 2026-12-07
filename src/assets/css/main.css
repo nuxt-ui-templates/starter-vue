@@ -3,6 +3,7 @@
 
 @theme static {
   --font-sans: 'Public Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 
   --color-green-50: oklch(90.98% 0.04338 166.72);
   --color-green-100: oklch(88.46% 0.05417 166.29);
@@ -14,6 +15,48 @@
   --color-green-700: oklch(45.657% 0.08188 161.06);
   --color-green-800: oklch(32.298% 0.05338 161.83);
   --color-green-900: oklch(17.276% 0.02184 161.78);
+}
+
+@layer theme {
+  :root,
+  .light {
+    --ui-container: 80rem;
+
+    --ui-text-dimmed: var(--ui-color-neutral-500);
+    --ui-text-muted: var(--ui-color-neutral-600);
+    --ui-text-highlighted: var(--ui-color-neutral-950);
+    --ui-border-muted: #ECECEF;
+
+    --code-keyword: #7C3AED;
+    --code-function: #2563EB;
+    --code-attribute: #BE185D;
+    --code-string: #3F3F46;
+    --code-line: #A1A1AA;
+    --code-highlight: rgb(9 9 11 / 4%);
+
+    --file-typescript: #2563EB;
+    --file-vue: #15803D;
+  }
+
+  .dark {
+    --ui-bg: #09090B;
+    --ui-bg-muted: #111113;
+
+    --ui-text-dimmed: #8B8B94;
+    --ui-text-muted: var(--ui-color-neutral-400);
+    --ui-text-highlighted: #FAFAFA;
+    --ui-border-muted: #1F1F23;
+
+    --code-keyword: #C4B5FD;
+    --code-function: #93C5FD;
+    --code-attribute: #F9A8D4;
+    --code-string: #D4D4D8;
+    --code-line: #52525B;
+    --code-highlight: rgb(255 255 255 / 4%);
+
+    --file-typescript: #60A5FA;
+    --file-vue: #4ADE80;
+  }
 }
 
 .dark {

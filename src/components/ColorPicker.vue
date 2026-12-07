@@ -1,10 +1,12 @@
 <script setup lang="ts">
+// Hex values are the 500 shade, which is what `--ui-primary` resolves to here
+// in both light and dark, so each dot shows the colour it applies.
 const colors = [
-  { name: 'green', hex: '#00DC82' },
-  { name: 'blue', hex: '#60A5FA' },
-  { name: 'violet', hex: '#A78BFA' },
-  { name: 'orange', hex: '#FB923C' },
-  { name: 'rose', hex: '#FB7185' }
+  { name: 'green', hex: '#42B883' },
+  { name: 'blue', hex: '#2B7FFF' },
+  { name: 'violet', hex: '#8E51FF' },
+  { name: 'orange', hex: '#FF6900' },
+  { name: 'rose', hex: '#FF2056' }
 ]
 
 const appConfig = useAppConfig()
